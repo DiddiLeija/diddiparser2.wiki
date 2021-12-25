@@ -33,3 +33,5 @@ Also, this parser introduced the **DSGPs** (DiddiScript Enhancement Proposals) t
 var name = "Diego";
 some_function("Hi! I am ${name}."); !# Equivalent to "Hi! I am Diego."
 ```
+
+Other DSGPs contributed to build a higher-level language.
