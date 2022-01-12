@@ -5,7 +5,7 @@ that becomes the bridge between other well-stablished languages, using a simple 
 
 ### DiddiParser 1 (May 2021 -- September 2021)
 
-[DiddiParser](https://github.com/DiddiLeija/diddiparser) (or also called DiddiParser 1, because of its successor) was the first DiddiScript parser, written in Python and created by [Diego Ramirez](https://diddileija.github.io). On May 14, 2021, the first release of the parser (**1.0.0**) was released. Then, many minor releases were published. However, due to several parser issues, the project was abandoned at September 2nd, 2021, one day after the 1.3 release.
+[DiddiParser](https://github.com/DiddiLeija/diddiparser) (or also called DiddiParser 1, because of its successor) was the first DiddiScript parser, written in Python and created by [Diego Ramirez](https://diddileija.github.io). On May 14, 2021, the first release of the parser \([**1.0.0**](https://pypi.org/project/diddiparser/1.0.0/)\) was released. Then, many minor releases were published. However, due to several parser issues, the project was abandoned at September 2nd, 2021, one day after the 1.3 release.
 
 This parser defined a really simple syntax for DiddiScript, with only functions and comments:
 
@@ -35,3 +35,5 @@ some_function("Hi! I am ${name}."); !# Equivalent to "Hi! I am Diego."
 ```
 
 Other DSGPs contributed to build a higher-level language.
+
+Finally, at January 9th, 2022 (after 3 months of development), the first release \([**1.0.0**](https://pypi.org/project/diddiparser2/1.0.0/)\) was released to [PyPI](https://pypi.org).
