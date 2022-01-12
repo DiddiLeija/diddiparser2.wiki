@@ -1,1 +1,1 @@
-[DiddiParser 2](https://github.com/DiddiLeija/diddiparser2) wiki by [@DiddiLeija](https://github.com/DiddiLeija/diddiparser2/wiki)
+[DiddiParser 2](https://github.com/DiddiLeija/diddiparser2) wiki by [@DiddiLeija](https://github.com/DiddiLeija)
